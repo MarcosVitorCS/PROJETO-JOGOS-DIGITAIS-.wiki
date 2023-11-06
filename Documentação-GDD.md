@@ -1,7 +1,7 @@
 SP SafeGuard - Documentação do Design do Jogo (GDD)
 Introdução
 
-"SP SafeGuard" é um jogo digital educacional que oferece uma experiência imersiva de preparação para desastres naturais na Zona Oeste de São Paulo. O jogo combina elementos de estratégia, missões e desafios em um ambiente virtual 3D realista.
+"SP SafeGuard" é um jogo digital educacional que oferece uma experiência imersiva de preparação para desastres naturais na Zona Oeste de São Paulo. O jogo combina elementos de estratégia, missões e desafios.
 Visão Geral do Jogo
 Descrição do Jogo
 
